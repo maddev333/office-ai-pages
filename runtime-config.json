@@ -78,8 +78,7 @@
     "toolExecutionTimeoutMs": 180000,
     "toolApprovalEnabled": false,
     "childAgentsEnabled": true,
-    "childAgentMaxIterations": 25,
-    "boundedImportsEnabled": false
+    "childAgentMaxIterations": 25
   },
   "streamingToolSinks": true,
   "webgpu": {
