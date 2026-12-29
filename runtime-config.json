@@ -36,6 +36,7 @@
     "compactPlannerContext": true,
     "semanticLayerEnabled": true,
     "ocrEnabled": true,
+    "excelDashboardsEnabled": true,
     "a2aDelegationEnabled": true,
     "mcpOAuth": {
       "enabled": true,
