@@ -38,6 +38,7 @@
     "ocrEnabled": true,
     "excelDashboardsEnabled": true,
     "a2aDelegationEnabled": true,
+    "toolGroupsEnabled": true,
     "mcpOAuth": {
       "enabled": true,
       "relayEndpoint": "https://officeai-mcp-relay-win-6ca8e373.azurewebsites.net/mcp-relay"
